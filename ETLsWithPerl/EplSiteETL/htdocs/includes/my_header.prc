@@ -2,7 +2,7 @@
 # EplPortal,Configuraci�n
 ##This File has logic design from PHP-NUKE ported to Embperl.
 #EplSite: Web Portal And WorkFlow System.
-#Copyright (C) 2003 by Carlos Kassab (laran.ikal@gmail.com)
+#Copyright (C) 2003 by Carlos Kassab (ckassab@pm.me)
 #
 #This program is free software; you can redistribute it and/or modify
 #it under the terms of the GNU General Public License as published by

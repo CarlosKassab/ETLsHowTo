@@ -1,6 +1,6 @@
 ########################################################################
 # Eplsite,Subroutines for EplSiteReports module
-#Copyright (C) 2012 by Carlos Kassab (laran.ikal@gmail.com)
+#Copyright (C) 2012 by Carlos Kassab (ckassab@pm.me)
 #
 #This program is free software; you can redistribute it and/or modify
 #it under the terms of the GNU General Public License as published by

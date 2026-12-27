@@ -1,0 +1,33 @@
+Project folders structure:
+
+📁 jss(JavaScript PolyglotContext shell)
+├── jss.jar
+├── 📁 jarlib (all the JDBC libraries here)
+├── 📁 runscripts
+│   ├── Catalogs.bat
+│   └── Catalogs.sh
+📁 Scripts
+├── 📁 lib                                                    ← global (../lib/ from catalogs/)
+│   ├── 📁 DataBaseConnections.jss
+│   ├── 📁 WriteToFile.jss
+│   ├── 📁 GeneralETL_ConfigVariables.jss 
+│   └── 📁 ETL_GeneralLibs.jss -> Loads all librarie files
+├── 📁 catalogs                                               ← CWD for REPL
+│   ├── Catalogs.jss
+│   ├── CatalogsConfig.jss
+│   ├──📁lib                                                  ← catalog-specific (lib/ from catalogs/)
+│   │  ├── ProductionLineCatalog.jss
+│   │  └── SitesCatalog.jss
+│   ├──📁queries                                              ← (../queries/ from catalogs/lib/)
+│   │  ├── ProductionLineQueries.jss
+│   │  └── SitesQueries.jss
+│   ├── Catalogs.jss
+│   └── CatalogsConfig.jss
+└── 📁 data
+    ├── 📁 SourceDB
+    │   └── SourceDB.sqlite
+    └── 📁 TargetDB
+        └── TargetDB.sqlite
+
+
+

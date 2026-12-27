@@ -1,5 +1,5 @@
 #Set the path to Oracle Libraries
-#export LD_LIBRARY_PATH=/home/laran/Apps/instantclient_11_2
+#export LD_LIBRARY_PATH=/home/ckassab/Apps/instantclient_11_2
 #Run eplsite preloading your modules
 #In this file you can add or delete DBI/DBD modules preloaded.
 

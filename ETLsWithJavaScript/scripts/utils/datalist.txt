@@ -1,0 +1,4 @@
+Warehouse|Location|LocationTo
+W391|L3452|L002
+W230|L34567|L004
+W391|L9876|L5678

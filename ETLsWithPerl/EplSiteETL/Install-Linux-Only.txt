@@ -2,7 +2,7 @@
 EplSite ETL Installation using your Linux distribution Perl install.
 
 1.- Uncompress EplSiteETL file to your desired install path, 
-or clone the repository: https://github.com/LaranIkal/ETLsHowTo
+or clone the repository: https://github.com/CarlosKassab/ETLsHowTo
 And copy the directory EplsiteETL to a directory where you want to run EplsiteETL, such as /Home/yourusername/Apps
 So you will have /Home/yourusername/Apps/EplsiteETL.
 

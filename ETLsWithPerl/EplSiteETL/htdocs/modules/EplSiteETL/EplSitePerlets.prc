@@ -1,7 +1,7 @@
 ########################################################################
 # Eplsite,Addresses script to execute Perlets
 #EplSite: Web Portal And MigrationFramework System.
-#Copyright (C) 2011 by Carlos Alberto Kassab (laran.ikal@gmail.com)
+#Copyright (C) 2011 by Carlos Alberto Kassab (ckassab@pm.me)
 ########################################################################
 
 

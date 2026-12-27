@@ -2,7 +2,7 @@
 # Eplsite,config file
 #
 #EplSite: Web ETL and reporting tool.
-#Copyright (C) 2012 by Carlos Kassab (laran.ikal@gmail.com)
+#Copyright (C) 2012 by Carlos Kassab (ckassab@pm.me)
 #
 #This program is free software; you can redistribute it and/or modify
 #it under the terms of the GNU General Public License as published by
@@ -59,7 +59,7 @@ $globalp->{smtpuser} = "";
 $globalp->{smtppassword} = "";
 $globalp->{pagetitle} = "Web ETL and reporting tool Based On HyperTextPerl";
 $globalp->{sitename} = "EplSite ETL";
-$globalp->{adminmail} = "laran.ikal\@gmail.com";
+$globalp->{adminmail} = "ckassab\@pm.me";
 $globalp->{main_module} = "Content";
 $globalp->{site_logo} = "logo.gif";
 $globalp->{site_language} = "english";
